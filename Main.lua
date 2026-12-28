@@ -8,7 +8,7 @@ gui.ResetOnSpawn = false
 gui.DisplayOrder = 999999
 gui.Parent = player:WaitForChild("PlayerGui")
 
-local img = Instance.new("ImageLabel")
+local img = Instance.new("ImageLabel") img.Image = "rbxassetid://133649669982582"
 img.Name = "ScaryImage"
 img.Size = UDim2.fromScale(1, 1)
 img.Position = UDim2.fromScale(0, 0)
